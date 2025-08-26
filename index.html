@@ -6,7 +6,7 @@
     <title>Navigation Menu</title>
 </head>
 <body>
-    <h1 style="text-align: center; margin: 0; font-family: Arial, Helvetica, sans-serif;" >Navigation Menu</h1> 
+    <!-- <h1 style="text-align: center; margin: 0; font-family: Arial, Helvetica, sans-serif;" >Navigation Menu</h1> 
 <nav>
   <table border="2" align="center">
     <tr>
@@ -19,8 +19,10 @@
 </nav>
     <div>
 <section id="home">
-    <h1>Top 10 Football Teams in the World</h1>
+  <article> <header>
+    <h1>Top 10 Football Teams in the World</h1></header>
      <p>Discover the most popular and successful football clubs global, known for their achievements, fanbase, and history.</p>
+    </article>
     <ol type="A" start="32">
 <li> Real Madrid (Spain)</li>
 <li>Manchester city (England) </li>
@@ -36,13 +38,14 @@
   </section> </div>
   <div>
 <section id="About">
-    <h1>About This Site</h1>
+  <article><header>
+    <h1>About This Site</h1></header>
     <p>This website provides information about top football clubs, popular recipes, andweb development basics. it is designed to give clear and concise content for readers intersted in sports, cooking, and technology. </p>
+    </article>
   </section> </div>
   
  <section id="Recipes">
-    <h1>Shawarma Ingredients</h1>
-    <br>
+   <header> <h1>Shawarma Ingredients</h1></header>
     <p>Learn how to make aauthentic Shawarma with the freshest Ingredients:</p>
     <div style="display: flex; justify-content: space-between; align-items: flex-start;">
     <ul type="circle">
@@ -68,12 +71,7 @@
     <img src="imag.webp" alt="imag" width="200" height="200">
    </div>
   </section> 
-   <section id="Get In Touch">
-    <h1>Contact Us</h1>
-    <p>Email: example@gmail.com</p>
-    <p>Phone: 0987654321</p>
-  </section> 
-  <h1>Web development Basic</h1>
+   <header><h1>Web development Basic</h1></header>
 <dl>
 <dt>HTML</dt>
 <dd>HyperText Markup Language-Structure and content of web pages.</dd>
@@ -110,9 +108,38 @@
 <ul type="circle"> 
     <li> <a href="https://www.facebook.com">Summary. </a></li>
      <li> <a href="https://www.facebook.com">Future Work</a></li> </ul> </ul>
- <h1>Media and resources</h1> <br>
+<header> <h1>Media and resources</h1> </header>
  <p>Visual example and videos can enhance understanding:</p>
  <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAASYAAACrCAMAAAD8Q8FaAAABfVBMVEX/9KQy2ekPt8AFk5///wH+/v40NDIAjZ//9qQb2Oz79aH486TF16H/9aAAkJ0Ak58AtcEAjJ8AjZoAipkPucIe1/AAs7tqtb1MprB3u8KMxcsu2ecZ2Ov69KHe5qG73uB8vsOq1NggxtIJnag0LSobmJ5b3d7H7Li76r4u2eVSxLte4Mjb901Ipa6hztVesLnY8fHq8qrB6euk7I9Do6Cg5sgMp7Jkx7hv39ja8LCM489h3t1N2+Gz6MTo8qp84tSn732T5czx/B9P3dGn2rCE0bQtvb6936yU6KKP1bLQ7rNF3NaB5LK08He206GOwaBorqGjyqN9t6Du/DG61KCR2NxKxMvp+PhxztJr4r/R9VnE8miv196I1trJ6+ys4uT8/Xr9/cb9/e6T6Jtp4e38/WT8/Vb8/t555bb+/T7g+Tqb6pZXqqC/8nD+/pLU9lLG5lYbZntMRSONjSK5uBrV1hDn5wl8fSQxJikjJDMYGjIySUw0Zms0HRQ0f4QeU95UAAATDklEQVR4nO2dj1vTWNbHp6S8TVp7C0nbm1wKSawIiGmKOipYFUEZFFERBRStszqz4zLjzu777u7rzM7M377nJm3J7x+VpLjmO88g0NbHfJ7vOffcc29yv/oqU6ZMmTJlypQpU6ZMmTJlypQpU6ZMmTJlypTpv0Jlh0b97zl9Aiil5fmvV67f6HQWFhY656/fvnNz7tZ0xmogtlxevnm706hxDa6R64vj4BdT51fmb5XL7Kj/iaNXuTy30uE4LuctoNVZmSt92aTARys5J6IpD1TX50tfbPiVy/PnPXzEbXma6vaDLzJRAaSOZ6hxqw2vXze4zs0vz1LlOW9IudzCxQXvF3Lc1J2l/wpQLAxbZfjCGv/7j1Hlpes1Hxa5ztq6X0IHS91hP29QQIZd+ubuvWsXNjaq1Y2NjQvX7t39ZqZUBF7Ot5bnc74kuPW1Rd8X4eWFuc922APjFJfvXtuYMDQ2MUZl/lC9cO+bpaKd1PTtIA6L+U1fpxlvuP55piiw0YN7VcrHU/DCxv3l4wBkb/llpb6b1jzGOqum5j4/Tmx56X7VD9Exqo17yyao8oNgBuAm3xw+eM/Xnxun8vK1MEZ9UhfuliDBz3kO9xZt5S92Qt4CgVcc9YVbxLqyr0PlpYiQTFLVe6W5oIDrYVp7GPom7vz06BM5yxbhP7YEot8Xi964WPZ+dEYmqLNh108x5bdDMeW4TmmknADL9Myjx0+uzBZAkwU0e+XJ40czJbezyssbMSmNVcMpcev5/MPAoW7gp5HwMcQWZ3Z+qkwWCggxFQYEXxACXJWfHs9MF62kyvdjxFtkSoabPoS7ieanEeVxtljauQL+YZgeIBBiej8iQPX0GduPP7Z4LS6ksXoUSrl1yE0R3AScVkbBCYz0BBhVelQqJieN6ExfCE2ipzOGpdil2AE3NhYhMYEau/ldVzPFm9N86pxMSBSFQaQpSQoP3yOJlxBjESpceVZky7eqsSGNjUW69hwHmMIKpz7RpZQplUtPjWBDutKkf0iI15sa0VyY4LXJ2WdLG7Zgqj43qFWf79U/2Uy5hbX8dkRMuRvp2ql4plLohRppCYwmKIgRJElQNF3AFFMFIaujxqwRt9cdH38DfOpvxsfbe76UIuVvUCe/djlKCqfi5lOsClj26aThJEZkeLGrqgqRGV4imGdUGnYIGOn4mBOqW0Ouvj8O2qtW9+if+35+qkc0Uy63lr8cKYVTTaVXPbGlK5PG1UM+wpLUJi25TTRNIpoodOG3uiRirEm8kcQBFrpqS0zURMe65IcpqplynYvR3ZTj7qQVduzSrGGUCsJNplVBBMlElHWlpRNdJTDeaTxu8oyuASRNUlClaU/f9QMrpoNPzEygGlfzX2pxcSqlRakXShVR1gQZSRovKhpRZF3kBUknTfCTUCEiUWWGkZuaiMbsmKptK6a2awism/6KeNU1buvFw83Nhy868G2EDzRSslOJeqkCQz+vY6mpyDIMdURTZQg7GOxwUxeJhIjWamGJF7CqKNaQO3i+Z6cEyam697xnqTrN5/V2+81GNDNxta3Nl/m+1g4fLkTIUVOp2Im9Qoe4Ck8UEWu6gnUZy+AivkJgmJM1UZK0row1piWKBFIUekWsTtkf99S+QXKvPX5Qr9PE/jySmWqLh3mHtrdCQXHzKVAqPjULAQUTIiPME6JiTRGlJqNLMsFY6MqtpiyLvKZKRJeJrllH/ANvSuPjr2kwGhnd8NpB/TiB+0VSreOCRLUalqUaKdRO7JlJc4jXMBZ1CSpJAnUAozWhJFAFWcOMSrBAFBWLjMDIMiGCNetc8sPUhnw00R382K32Y27x8vqC53XXHnpBorG3GGKo5EtxtjTbr4UkiZEYBSFe0FUJprtYFGgFTipYgkSOJczPtohORNsw99wP0xsK0fLqfn+Sxi3uHr5YcJOqXfahlA9tqzRuJm0n9rEZclBASjBLgSJSECXMKK+QQIRKgWBVbtHEVVAhu4uioLd4e2VZ9fRTG+YsZlLq69JgLsvlXq4dHb2Y4mzXXvtAeXz7p7fj4z8UXZzeBXJqJN5QKZmUiIIxpHACVRGUA0RhJMjatKSEMVCnfSeiEknWea2l6Y7xfs8LE8xc9va71vT+nRXJJsxtL2++sFx7bRVgfP+2/+7vnZyCV6SmEu7PFQ0zVRi+q4hNXYM4IwQrGq8QURWJLjFEaRqYoLRkYKond/W6A5NnEgdMtsp8fN+2TFDbot453Oz0s3NtE34uWt7/ZycnrwXOgR+55WQxlXvTNAFjLIsilNpaCxERtTQR62AmDNai3SZBI6KIFV0hirN09HHThL2YeuNYTeHWL1JQi1uc+ZOD0vgPrjzubEBBifV+tQePu5koJfbZZC/m9JakKiqkJTrjbUFtIGJJaQltEWkaMuZ6BBKYhqWrznmKd+H0pv7a9sJ3OedVcu/g2vNHRtapHUFasv8Ff3Fy2raFHTf1HjLcYv+nZLuYxSu9FgkmLUWBsR/BsCaKKm7B2MZDttJFxGPgCPRguodeYcFhJt+CYL9et/hp32NprrZFy6SLkHWMUuCt/fPfutL4usVInfe7kK8WBn/r+SQxsTOTRmaCSklq6vCH2FUVmI7oitpECApOQQQrqS2eF2Wjl9LknZNe34LgUt1aUzljrmeodZiYXNxer8E1/9XxeTemw56duNzi4Vo+f7RqsddUkpjMArzCSwIUSRrUkVBJgr0wUQUCHoMxD8Y9RYdiCRI7giyFHB2UXqHtpT1be8UVc70rbvwI13/5BXz5k+Pzrhyezxt5rDZlTmg2O1byjQSndWzJWBNAClhGVBiolDSCJSRitSVrtBuuahCMFJKsYFWQCLxvzKlL4/uuwIP5SdteUHlTole9frhWO3TH3Fs3pfyPgGlrdZemtFXHDKZxK0FMj8xqQNJRhaYlhtdVXeN5XZNUFVzF61B58xoUBi1GUKSmLDljjtqpWp9wRN6ber1atfms679rgJvqTOXdmEoemI4gyoxvPiw6Gwfcg+QwFX8ym3G8qPdX4phWi2ia2n6lENISBIWHUVBvwWAHiQqrkuTd57ZnKCgGnL987kuJXiKNufwPdkwelPL5hRwY78PqZfe2H24uMUrsUsFckYMsJBqLczBlUbAiyrJEWl21K4lNCQFDSUVNiEkdy5InJUf38vUgHg/6gfdd0B4UczJnq5rcVbih91xu6/1Uw6MgbyS3cMDuFAZLAEabm9EVqaXyUDwJogxjHCaQxFtQZRKVvs6jlui9NmeOae1u1ygB2v1eOLiqN9oFmSlXM9snVkruYc7QO86vC5Pg+opZNJkrBRoxlugUBiNFFLSWKKgaz2AoBaRmV6I9OoYR9YJznOvzMBomdRAtKdv9pLVXNV95vReM6aLB4M/H6dtjlDO07TuxS85NbGlysJxERImu71Z4AAPzEhjeFNqDY5DRFyeG2Sqagr1jjkZdd/w1zUgH423a3q1XD+o0N1Wpm9r14CUVWoJT/cWsCd7+1QcSpO5RYHp2HHMCHeCwpBKp25U0rLdkmVdEVRcQZnieJ5pOM5iu+WGiYHoeMpYHIFe9frNPMU1UD/ZC+ru0uOzp+2+/d01SLDocAabiU+uSN5akJoASBB7BXI68EngJYYkgXpUwhKJIMYnEH5NdrwfpvEtX7YLXMftuCpe/m7i5xDDNMjYBNCIiqYIwj7U2VORyS2QUOoOB32t0Xic2o2Ky1kw0CAOjrvYyHJCpVX9MSdVNbKm/QecYlNSSMNMkGMY2rGAdqm7ITYKu6yKBvI49iktvSFXLNGXfKLUCMW1HxbTpv+M+qSrcnPbaJYiq2NREugLe1LGqwPBXQTAIIk0UVQl+iESp3rV4afy5UR4ERR3nt1TgUsAtGknN6diZgpMSzOb4piIZ32L1lcYLCFUQVOIVha6Ru7YO+MnWaDKrqMCo60SktObf6E2uQ8A6chNTqUjAhTdjEeoDCSpLDWkw4VNaGsa01atEwvTcxmn/IDTqfo6GKWD7RScxTMUdp500GO4InQtXAIkmtwhSXxFMA5DHXQHmfpgJ2uN1HHX2vm9oDo8adeu+f0PjdnJuKrmiTkfGji9U0QkvNhnITi25iZqASZeNZiYfLeqsA90+3XkRsrOpsRaF0kv/mEty805vVdwx2GkEa4wCHkKqrEqqSHhIS0iC4U5HTca5YOBNydrdrRuFZyClHLcZBdNiQDcmwS1zrCvqGGO/nK4QyOVaUxbVNoHySYHCAOMKhsJT998waJUFU/hAR2UpxH3lX4LTBajkMHm5ie4lIIwmEAlLMFVh6CKwQGirV8BNqJwmogXdpeqg2WR8IIRSjnsfjino1rEEe7xQX3pQYpgmNjaE8xKkKUQrggpCLV5TYOYrRKsvq2N1o3h6DWXmQRQz5aZqnntRrArcjJngwopnzBl+MssDa6nAQ00F/0cb6Ey92adbVatj4ZkpV+sY918E6iiIUqIZnPF204CNbS5j3MAScbJiyEI02Ezc1Ivdy7VaSBYPuvk3yXsN2EfuyUqIUAwzWRVM6f3hEV1b6jXnfOQ/6TX+jsS2ELDsbLCZPBTHTBYFd1Fe0JrpXcfcRuCntYWc6wkhFiW3+RLMFBdTEmaqvaPrvsYOHnODk7fe1YDnu5rf7T7JbSosxzYTSsBMHbo42V+Z9M/iu5yxSuU32DUSuz3aPaEL13BmqgY9cICu0P04cNaqH6aHgOn9ETWV9yNVElvLLKHYZoo2nXOqHnBfXOfHtfyRZfupX0PFKAZqdA/K4ZQXp8T2ynkX4IGK1pJzKSDkaGNg25qY/Tapvje3im3nd/NHXtSTag94dS6TMVNAA4XbOjI2T1i04G8mKvhA/qL7toOklgvYr1IrBvxDjlvc/dm539vbToNHEnB0x+baCyenpDqXqYVcUJup8+GhuxLystPuMRZuffElcLJ/rJHQhsL+fQUxhJzbd6MpqGfZ6XgM7161k205hdvafpm338WSVAlePB31t6c8SnGH5Wq5yz+ft/4iodpyGDONDYcpNiWP1QP3bK523roQlVgCX6rEddOQZhoCk7s/t+VZKR1/m1yrqfRkslCpONd8AzENySl+1C38y07pbyE3PyW5Ta4483R2Ms5o1xwy6kK27Hjp7//7f//4p8HqX//8x/+fmwyhlOhNPWxx+syTGKGHmKv14RxVr56N9hiPgT7+8suvv/76kX755eO/Q96c2N6BASj34nggKNSsD2mpsWqc2Js49z9WhXQ+E78b2m/FIIjUcBOWGA8ggOT8mw3TudnANy8k/6SGckxKw3ecYg15sx9tmCaC3ttYTv4m3yGqzEoKmHI2NwXmplSeVni8kTe6hsQU7eFWpq7agy4gNzUSve1pgMm5cSeChjRTnPrJkZv4gLem8egm8/bVeBp20SAOptnfLZzO/e6fm5LblWpR/IGOGX5uF6saP3vsp49/+H8wnQftsKVCjNlKT8OOdDFr8X//fs7Q77/5v4dLJTFB0MWpwg1Vhk5NMevw3ATzx2+//aGdDVoQT+mZch5bVE+JmaIotScUDtHpPT2Ykn+MxQBT7KCDeiC1vlOYltJ6nhw7Ex/TsHaK33YKFpf4o2OOVYzNaciFg5OPuuR2gXsodhJHw07p4o50IUqlsDzG5N4YHoJpyEZK0D6CYZRSydTHtFSIG3ZDRt3J5iYu3eMe2KW0ljVPllMKvTgbpvgFJszqhtMJckrvqal9TLHdNPTkN/rjeMMxJfxIKxempfTcdIJ26qR9zsMQvZRTgCm5e8J8NESbd/SYEnzMh4/YnfhD3bAV5slhSjk1fdV/Gq9FFQYVghPWyN2UznOK7Zp+WjAOVKHnqBQKk5PoypPHO0GROPqgS7cEN8UWS2d2Hj8FPd55dGamVC4Wi2XX8wmsmIZeNIj8NPkQjegEGuOAJ+OMJ9Y8vIgNxDTs+vhJuYlbGf35WIbY4J1PI8aU3I0XMVUOxORnp7ADfE6q5cTdPCVuKgffjoiujlUHW50mekdlVi/c2wikdGKN3sZpwRS2aE63hBlPIqzSo1av3b/7YIYeYRiG6YTsNIJDn7wVYacKEs5Ml0ql6bJxhK+R+csXQjB5ZyeuwXFhR0Ta3ZR6Ee6jKBt6Cs+cJ/qVL4QeL9bfNNegZxgDHo5buLHy9fxyKfScTCvX0xN0ETA9cp17GIqpapA6e/b2ysqdr2/Ozy0v0fOkwY7lOJhOjZui3ATshSnMTD1NnCmbdI4/ej6czjGm0+Imlh4IGaLJHec/thgedD1M37gIx8GU5hJdsM5E0IzrWqMeEOmB6cZniYmNIueHomO668YUY6z7/E6HtulTMF2P4aZTM1kZTmzkU1k/DVPa6yonrOiY7n8appEcUXtiihx0XzimyAXBPed1xsOU+sLKyaoUWc5PxsKU/vrTaVE8TKM6ZnzkilcQpHzc8elR+QYXQ6NYWTkdmp4uRtZ0wkesnWZFmh55T5IyZcqUKVOmTJkyZcqUKVOmTJkyZcqUKVOmTA79B9oNpUXSobO7AAAAAElFTkSuQmCC" alt="img"> <br>
 <iframe width="360" height="215" src="https://www.youtube.com/embed/dItUGF8GdTw?si=cHrflRD596i21_9B" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<section id="Get In Touch">
+   <footer>
+<header> <h1>Contact Us</h1></header>
+  <article><p>Email: example@gmail.com</p>
+  <p>Phone: 0987654321</p></article>
+</footer> 
+</section> -->
+<!-- <form action="">
+<div> <label for="Username">Username</label> <input id="Username" type="text" required placeholder="Enter your name" > </div>
+ <div> <label for="email">Email</label> <input id="email" type="email" required placeholder="forexample@gmail.com" > </div> -->
+<!-- <label for="">Language:</label>
+<select name="Language" id="Language"><option value="Css">CSS</option>
+<option value="HTML">HTML</option>
+<option value="DB">DB</option></select> -->
+<!-- <div><label for="FULL NAME">FULL NAME</label> <input id="FULL NAME" type="text" required placeholder="Enter your full name"> </div>
+<div><label for="Date of Birth">Your Birth day</label> <input id="Date of Birth" type="date" required placeholder="Enter your birth date"></div>
+<label>Gender:</label>
+<div><input type="radio" name="Gender" id="Male"> <label for="Male">Male</label> </div>
+<div><input type="radio" name="Gender" id="Female"> <label for="Female">Female</label> </div>
+<div><input type="radio" name="Gender" id="Others"> <label for="Others">Others</label> </div>
+<div> <label for="email">Email</label> <input id="email" type="email" required placeholder="forexample@gmail.com"> </div>
+<div> <label for="Password">Password</label> <input id="Password" type="password" required>
+</div>
+<div> <label for="Confirm Password">Confirm Password</label> <input id="Confirm Password" type="hidden"  required></div> -->
+<div>
+   <label for="email">Email</label> <input   id="email" type="email"    required autocomplete="off">
+
+</div>
+</form>
 </body>
 </html>
